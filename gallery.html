@@ -1,45 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta charset="UTF-8">
-    <title>Gallery</title>
-    <link rel="stylesheet" href="styles.css">
-    <style>
-        /* Additional styles for this page */
-        .artwork {
-            position: relative; /* Changed from fixed */
-            max-width: 100%; /* Ensures image doesn't overflow */
-            height: auto; /* Maintains aspect ratio */
-            margin-bottom: 20px; /* Adds space between images */
-        }
-
-        .gallery {
-            text-align: center; /* Center aligns the text */
-            font-size: 6vw; /* Responsive font size */
-            font-family: 'Satisfy', cursive; /* Added font family */
-            margin-top: 20px; /* Adds space above text */
-        }
-          .return-button {
-            display: block; /* Ensure button takes full width */
-            margin: 20px auto; /* Center the button horizontally */
-             
-        }
-    </style>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160f24">
+  <meta name="description" content="Browse the artwork in Vivienne's Art Gallery.">
+  <title>Vivienne’s Art Gallery | Collection</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="gallery.js" defer></script>
 </head>
-<body class="purple-theme">
-    <h1 class="gallery">Gallery</h1>
-  
-    <img src="images/1.png" class="artwork" alt="Artwork 1">
-        
-    <img src="images/2.jpeg" class="artwork" alt="Artwork 2">
-
-    <img src="images/3.jpg" class="artwork" alt="Artwork 3">
-    <br>
-    <a href="index.html"><button class="return-button">Return to Home</button></a>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="index.html" aria-label="Vivienne’s Art Gallery home"><span class="brand-mark" aria-hidden="true">V</span><span>Vivienne<span class="brand-small">ART GALLERY</span></span></a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="gallery.html" aria-current="page">Gallery</a></nav>
+  </header>
+  <main id="main" class="shell gallery-main">
+    <section class="gallery-intro"><a class="text-link back-link" href="index.html">← Back to home</a><p class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> Vivienne’s collection</p><h1>The <em>gallery.</em></h1><p class="intro">Explore each piece up close. Select any artwork to open the larger view.</p></section>
+    <div class="gallery-toolbar"><span class="eyebrow" id="art-count">The artwork</span><span class="gallery-hint">Select to enlarge <span aria-hidden="true">⤢</span></span></div>
+    <section class="art-grid" aria-label="Artwork collection">
+      <!-- To add art, copy one entire article below, give it a unique id, and update its image path and labels. -->
+      <article class="art-card" id="artwork-1">
+        <a class="art-link" href="images/1.png" aria-label="View artwork 01, yellow dragon and bee"><div class="art-image"><img src="images/1.png" width="1751" height="1082" alt="A yellow dragon with purple accents looks toward a small bee on a white background"><span class="expand-icon" aria-hidden="true">⤢</span></div><div class="art-caption"><div><h2>Artwork 01</h2><p>Dragon &amp; bee</p></div><span class="art-index" aria-hidden="true">01</span></div></a>
+      </article>
+      <article class="art-card" id="artwork-2">
+        <a class="art-link" href="images/2.jpeg" aria-label="View artwork 02, dragon with blue light"><div class="art-image"><img src="images/2.jpeg" width="1461" height="1039" alt="A black and gray winged dragon surrounded by electric blue zigzag lines"><span class="expand-icon" aria-hidden="true">⤢</span></div><div class="art-caption"><div><h2>Artwork 02</h2><p>Dragon &amp; blue light</p></div><span class="art-index" aria-hidden="true">02</span></div></a>
+      </article>
+      <article class="art-card" id="artwork-3">
+        <a class="art-link" href="images/3.jpg" aria-label="View artwork 03, skull study"><div class="art-image"><img src="images/3.jpg" width="1152" height="1536" alt="A skull rendered in blocks of beige, gray and blue against a charcoal background"><span class="expand-icon" aria-hidden="true">⤢</span></div><div class="art-caption"><div><h2>Artwork 03</h2><p>Skull study</p></div><span class="art-index" aria-hidden="true">03</span></div></a>
+      </article>
+    </section>
+    <div class="gallery-end"><span aria-hidden="true">✧</span><p>Thank you for visiting.</p><a class="text-link" href="index.html">Return home →</a></div>
+  </main>
+  <footer class="site-footer shell"><span>Vivienne’s Art Gallery</span><span>Made for the love of art. <span aria-hidden="true">✦</span></span></footer>
+  <dialog class="lightbox" id="lightbox" aria-labelledby="viewer-title">
+    <div class="viewer">
+      <div class="viewer-top"><span class="viewer-count" id="viewer-count" aria-live="polite"></span><button class="icon-button" id="close-viewer" type="button" aria-label="Close artwork viewer" autofocus>×</button></div>
+      <div class="viewer-stage"><button class="icon-button viewer-prev" id="prev-art" type="button" aria-label="Previous artwork">←</button><img id="viewer-image" alt=""><button class="icon-button viewer-next" id="next-art" type="button" aria-label="Next artwork">→</button></div>
+      <div class="viewer-caption"><div><h2 id="viewer-title"></h2><p id="viewer-description"></p></div><a id="original-link" class="text-link" target="_blank" rel="noopener">Original image ↗</a></div>
+    </div>
+  </dialog>
 </body>
 </html>

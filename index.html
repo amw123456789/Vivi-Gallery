@@ -1,37 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Vivienne's Art Gallery</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
-    <style>
-           
-        .title {
-            font-size: 3rem; /* You can adjust the font size to your preference */
-            text-align: center;
-            position: absolute;
-            left: 50%;
-            top: 40%;
-            transform: translate(-50%, -50%);
-            width: 80%; /* Adjust the width as needed */
-        }
-
-        .enter-button {
-            display: block;
-            margin: 0 auto;
-            margin-top: 20px; /* Adjust the margin as needed */
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160f24">
+  <meta name="description" content="Explore Vivienne's Art Gallery, a collection of imaginative artwork.">
+  <title>Vivienne’s Art Gallery | Home</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="purple-theme">
-    
-    <h1 class="title">Welcome to Vivienne's Art Gallery</h1>
-              
-    <a href="gallery.html"><button class="enter-button">Enter Gallery</button></a>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="index.html" aria-label="Vivienne’s Art Gallery home"><span class="brand-mark" aria-hidden="true">V</span><span>Vivienne<span class="brand-small">ART GALLERY</span></span></a>
+    <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="gallery.html">Gallery</a></nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> An imaginative collection</p>
+        <h1>Welcome to<br><em>Vivienne’s</em><br>Art Gallery.</h1>
+        <p class="intro">A little corner of the world for creativity, imagination and art. Come in and explore.</p>
+        <a class="button primary" href="gallery.html">Enter gallery <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-label="A preview of the collection">
+        <a class="hero-frame" href="gallery.html#artwork-2" aria-label="Explore artwork 02"><img src="images/2.jpeg" width="1461" height="1039" alt="A dark winged dragon framed by electric blue lines"></a>
+        <a class="hero-inset" href="gallery.html#artwork-3" aria-label="Explore artwork 03"><img src="images/3.jpg" width="1152" height="1536" alt="A skull rendered in muted blocks of color"></a>
+        <div class="hero-note"><span aria-hidden="true">✧</span> A world of imagination</div>
+      </div>
+    </section>
+    <section class="preview-section" aria-labelledby="preview-title">
+      <div class="section-heading"><div><p class="eyebrow">The collection</p><h2 id="preview-title">A glimpse inside</h2></div><a class="text-link" href="gallery.html">View all artwork <span aria-hidden="true">↗</span></a></div>
+      <div class="preview-grid">
+        <a class="preview-card" href="gallery.html#artwork-1"><div class="preview-image"><img src="images/1.png" width="1751" height="1082" alt="Yellow dragon looking toward a small bee"></div><span>Artwork 01 <span aria-hidden="true">↗</span></span></a>
+        <a class="preview-card" href="gallery.html#artwork-2"><div class="preview-image"><img src="images/2.jpeg" width="1461" height="1039" alt="Dark winged dragon with bright blue lines"></div><span>Artwork 02 <span aria-hidden="true">↗</span></span></a>
+        <a class="preview-card" href="gallery.html#artwork-3"><div class="preview-image"><img src="images/3.jpg" width="1152" height="1536" alt="Skull rendered in muted blocks of color"></div><span>Artwork 03 <span aria-hidden="true">↗</span></span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer shell"><span>Vivienne’s Art Gallery</span><span>Made for the love of art. <span aria-hidden="true">✦</span></span></footer>
 </body>
 </html>
-
